@@ -58,7 +58,7 @@ A lightweight, automated video wallpaper engine built specifically for **Pop!_OS
 * `sudo` privileges to install APT packages and install the compiled binary to `/usr/local/bin/`.
 
 ### Setup Steps
-1. Place `install.sh`, `rotate_wallpapers.sh`, and an optional `Wallpapers/` folder containing your videos in the same directory.
+1. Place `install.sh`, `rotate_wallpapers.sh`, and the `Wallpapers/` folder containing your videos in the same directory.
 2. Before running `install.sh` on a new system, verify two lines in `install.sh`:
    * **Line 17 (`git clone`):** Ensure the full repository URL is present:
      ```bash
